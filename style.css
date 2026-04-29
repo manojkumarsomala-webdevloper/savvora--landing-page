@@ -158,6 +158,8 @@ nav{position:sticky;top:0;z-index:100;
 }
 
 
+/* @media(max-width:600px) { } */
+
   /*  */
 
   .popular-dishes {
@@ -595,6 +597,10 @@ nav .btn-cta {
     text-decoration: none;
     border-radius: var(--round);
 }
+
+
+
+
 .logo-img {
     width: 90px;
     position: relative;
@@ -610,6 +616,39 @@ nav .btn-cta {
 
 .hero p {
     font-size: 12px;
+}
+
+.hero-image {
+    width: 95%;
+}
+
+ .subtitle img {
+        width: 14px;
+    }
+.subtitle {
+        font-size: 14px;
+}
+
+.section-header span {
+    font-size: 14px;
+}
+.section-header img {
+    font-size: 14px;
+}
+
+.popular-dishes {
+    margin-top: 40px;
+     
+
+    .subtitle img {
+        width: 14px;
+    }
+.subtitle {
+        font-size: 14px;
+}
+    h2 {
+        font-size: var(--h3);
+    }
 }
 
 
